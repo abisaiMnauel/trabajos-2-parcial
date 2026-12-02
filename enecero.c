@@ -6,14 +6,14 @@ int main(void){
 
     while (n != 0 ){  
 
-        printf("Ingresa n o 0 parfa terminar:   ");
+        printf("Ingresa n o 0 para terminar:   ");
         scanf("%i", &n);
 
         if ( n  == 0){
             printf("no cuenta el cero\n");
         }
         else if ( n < 0){
-            printf("pendejo los negativos no\n");
+            printf("los negativos no cuentan\n");
         }
         else{
             co++;
